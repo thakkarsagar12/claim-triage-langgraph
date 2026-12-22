@@ -1,0 +1,3 @@
+# rustqube has no default for Python type source. "none" keeps the scan running without type inference.
+[python]
+type_provider = "none"
